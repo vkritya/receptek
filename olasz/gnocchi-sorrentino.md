@@ -57,7 +57,7 @@
       - Forró vízzel óvatosan
       - Egy kis idő után egy villával meg lehet próbálni óvatosan kavargatni, hogy ne legyenek annyira összeragadva
    3. 2-3 perc után felúszik pár darab gnocchi, kész van, szűrjük le
-6. Ha a szószba rakott koktélparadicsomok héja kezd leválni, mehet bele a reszelt keménysajt, a tejszín, keverjük össze, pár percig főjön
+6. Ha a szószba rakott koktélparadicsomok héja kezd leválni, mehet bele a reszelt keménysajt, a tejszín és a paradicsomok másik fele, keverjük össze, pár percig főjön
    - Ha a reszelt sajt összecsomósodott a zacskóban, egy villával egész könnyen szét lehet szedni
 7. Kapcsoljuk le a lángot, mehet bele a leszűrt gnocchi, kavarjuk össze
 8. Bontsuk ki a mini mozzarellát és szűrjük le a levét! Egy-két percet várjunk és rakjuk be a mozzarellát is, keverjük össze
